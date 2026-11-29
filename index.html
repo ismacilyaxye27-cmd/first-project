@@ -3,9 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>LUCE - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>welcome</h1>
+
+<body class="bg-[#F5EFE6]">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-10 py-5 bg-white">
+        <h1 class="text-4xl font-serif text-[#A8752C]">LUCE</h1>
+
+        <div class="flex gap-8 text-[#5C4033]">
+            <a href="index.html" class="text-[#C58B2A]">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="flex gap-5 text-xl">
+            <span>⌕</span>
+            <span>🛒</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="flex items-center px-16 py-16 gap-10">
+
+        <div class="w-1/2">
+            <p class="text-[#A8752C] font-semibold mb-4">
+                FASHION & CLOTHING
+            </p>
+
+            <h1 class="text-6xl font-serif font-bold text-[#211A14] mb-5">
+                Discover Style That Defines You
+            </h1>
+
+            <p class="text-gray-600 text-lg mb-7">
+                Elevate your wardrobe with our curated collection
+                of premium fashion, exclusive design, unmatched quality.
+            </p>
+
+            <button class="bg-[#C58B2A] text-white px-7 py-3 rounded-full">
+                Shop Now →
+            </button>
+        </div>
+
+        <div class="w-1/2">
+            <img src="images/hero.jpg"
+            class="w-full h-[430px] object-cover rounded-2xl">
+        </div>
+
+    </section>
+
+    <!-- Collections -->
+    <section class="px-12 py-10 bg-white">
+
+        <h2 class="text-4xl font-serif text-center mb-10">
+            Our Collections
+        </h2>
+
+        <div class="grid grid-cols-3 gap-6">
+
+            <div class="relative">
+                <img src="images/women.jpg"
+                class="w-full h-56 object-cover rounded-xl">
+                <h3 class="text-center font-semibold mt-3">
+                    Women's Fashion
+                </h3>
+                <p class="text-center text-[#C58B2A]">Shop Now →</p>
+            </div>
+
+            <div class="relative">
+                <img src="images/men.jpg"
+                class="w-full h-56 object-cover rounded-xl">
+                <h3 class="text-center font-semibold mt-3">
+                    Men's Fashion
+                </h3>
+                <p class="text-center text-[#C58B2A]">Shop Now →</p>
+            </div>
+
+            <div class="relative">
+                <img src="images/accessories.jpg"
+                class="w-full h-56 object-cover rounded-xl">
+                <h3 class="text-center font-semibold mt-3">
+                    Accessories
+                </h3>
+                <p class="text-center text-[#C58B2A]">Shop Now →</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Discount -->
+    <section class="mx-12 my-10 p-10 bg-[#E9D4B5] rounded-xl">
+        <h2 class="text-5xl font-serif text-[#5C4033]">
+            Get 20% Off
+        </h2>
+
+        <p class="text-xl mt-2 mb-5">
+            On Your First Order
+        </p>
+
+        <button class="bg-[#C58B2A] text-white px-7 py-3 rounded-full">
+            Shop Now →
+        </button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white px-12 py-7">
+
+        <div class="flex justify-between items-center">
+            <h1 class="text-3xl font-serif text-[#A8752C]">LUCE</h1>
+
+            <div class="flex gap-7">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p>Facebook | Instagram</p>
+        </div>
+
+        <hr class="border-[#D4AF37] my-5">
+
+        <p class="text-center text-sm text-gray-500">
+            © 2026 LUCE. All rights reserved.
+        </p>
+
+    </footer>
+
 </body>
 </html>
